@@ -1,0 +1,7 @@
+!https://i.hizliresim.com/6jsfy8n.png(manager news sharing)!
+
+User Story: As a manager, I would like to share the latest news and photos of football players.
+
+
+Definitions of Done:
+Managers can upload and display the pictures of the football players that they are representing to increase their popularity.
