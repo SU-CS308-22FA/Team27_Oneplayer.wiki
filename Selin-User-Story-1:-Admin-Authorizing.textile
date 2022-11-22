@@ -1,1 +1,6 @@
 !https://i.hizliresim.com/qym8ay3.png(admin authorizing)!
+
+User Story: As an admin, I would like to be able to authorize new admins to increase the auditing of the webpage.
+
+Definition of Done:
+As the web page grows and new updates come, a single admin may not be enough, so the number of admins can be increased. The fact that the admin can increase the number of admins will cause the page to develop, attract more users and become more efficient for TFF.
