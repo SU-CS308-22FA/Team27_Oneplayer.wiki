@@ -1,0 +1,7 @@
+!https://i.hizliresim.com/hv7m11q.png(comments on post)!
+
+User Story: As a fan, I would like to be able to share my comments about football players.
+
+
+Definitions of Done:
+Fans with accounts can share their thoughts on players to be displayed on the profile pages of the players. By sharing my comments about their performance, I can increase my interaction with both the players and the users since other people will be able to see the comments. This will increase the interaction of TFF's website.
