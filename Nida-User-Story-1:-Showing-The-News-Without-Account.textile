@@ -1,0 +1,6 @@
+![showing the news without account](https://i.hizliresim.com/ffy3hod.png)
+
+User Story: As a fan or manager, I would like to see the spotlights on the welcome page before logging into the website.
+
+Definitions of Done:
+Both fans and managers can see the most important topics of the football community without having the need to logging into a webpage. This way they can access and read the news faster and easier
