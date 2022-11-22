@@ -1,0 +1,6 @@
+!https://i.hizliresim.com/dwmjumb.png(searching )!
+
+User Story: As a fan or manager, I want search bar and filtering to use the web page more effectively and easily.
+
+Definitions of Done:
+Both fans and managers can easily find what they are looking for and access the profile pages of both the teams and the players and also other users.
